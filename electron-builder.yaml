@@ -1,5 +1,5 @@
-appId: superProductivity
-productName: Super Productivity
+appId: br.com.upstream.pratica
+productName: Prática
 artifactName: ${name}-${arch}.${ext}
 
 files:
@@ -57,7 +57,9 @@ win:
         - arm64
         - x64
   publish:
-    - github
+    - provider: github
+      owner: Renatafontesteixeira
+      repo: super-productivity
 nsis:
   # Hardcoded to avoid spaces (SignPath converts spaces to dots). Also referenced in build.yml.
   # Deliberately no ${arch}: NsisTarget.finishBuild emits the universal installer
@@ -70,7 +72,7 @@ nsis:
   # so keeping only it halves the signing volume without asking users which
   # architecture they are on. Do not reintroduce ${arch} without re-checking
   # the quota headroom.
-  artifactName: Super-Productivity-Setup.${ext}
+  artifactName: Pratica-Setup.${ext}
   # allow to install to custom location
   oneClick: false
   allowToChangeInstallationDirectory: true
