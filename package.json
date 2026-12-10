@@ -9,10 +9,10 @@
     "GitHub",
     "Time Tracking"
   ],
-  "homepage": "https://super-productivity.com",
+  "homepage": "https://pratica.upstream.com.br",
   "repository": {
     "type": "git",
-    "url": "git://github.com/super-productivity/super-productivity.git"
+    "url": "git://github.com/Renatafontesteixeira/super-productivity.git"
   },
   "license": "MIT",
   "author": "Johannes Millan <contact@super-productivity.com> (http://super-productivity.com)",
@@ -385,7 +385,7 @@
     {
       "provider": "github",
       "repo": "super-productivity",
-      "owner": "johannesjo"
+      "owner": "Renatafontesteixeira"
     }
   ],
   "packageManager": "npm@11.18.0",
